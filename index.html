@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>놓치기 쉬운 복지·지원 정보</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>놓치기 쉬운 복지·지원 정보</h1>
+
+        <p>
+            잘 알려지지 않은 복지·지원 정보를 한 곳에 정리하여 필요한 사람들이 혜택을 놓치지 않도록 돕는 서비스입니다.
+        </p>
+
+        <input type="text"
+               id="searchInput"
+               placeholder="지원제도 검색..."
+               onkeyup="searchService()">
+    </header>
+
+    <main>
+        <section id="mainGrid" class="cards">
+        </section>
+
+        <section class="info">
+
+            <h2>프로젝트 소개</h2>
+            <p>
+                많은 지원 제도가 존재하지만 정보가 흩어져 있어 혜택을 받지 못하는 경우가 있습니다.
+            </p>
+            <p>
+                본 프로젝트는 생활·교육·건강·긴급 지원 정보를 쉽고 빠르게 확인할 수 있도록 제작되었습니다.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        사회공헌 프로젝트
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
